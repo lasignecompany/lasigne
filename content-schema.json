@@ -513,7 +513,7 @@
   },
   {
     "key": "method.titleStrong",
-    "label": "Título — negrito vinho",
+    "label": "Título — negrito verde-musgo",
     "group": "Método",
     "type": "text",
     "maxLength": 160,
@@ -521,7 +521,7 @@
   },
   {
     "key": "method.titleItalic",
-    "label": "Título — itálico vinho",
+    "label": "Título — itálico verde-musgo",
     "group": "Método",
     "type": "text",
     "maxLength": 180,
@@ -869,7 +869,7 @@
     "group": "Depoimentos",
     "type": "text",
     "maxLength": 140,
-    "default": "Novos clientes com um funil novo"
+    "default": "3 clientes de alto valor na mesma semana"
   },
   {
     "key": "testimonials.card2.context",
@@ -877,7 +877,7 @@
     "group": "Depoimentos",
     "type": "textarea",
     "maxLength": 320,
-    "default": "Depois de duas mentorias e da implementação do novo funil, Deividas voltou com novos clientes fechados."
+    "default": "Depois da conversa sobre o negócio, Deividas relatou o fechamento de três clientes de alto valor naquela mesma semana."
   },
   {
     "key": "testimonials.card2.quote",
@@ -885,7 +885,7 @@
     "group": "Depoimentos",
     "type": "textarea",
     "maxLength": 380,
-    "default": "“Fechei dois clientes depois de duas consultorias e um funil novo de aquisição.”"
+    "default": "“Fechei 3 clientes de alto valor na mesma semana que conversamos sobre meu negócio.”"
   },
   {
     "key": "testimonials.card2.meta",
@@ -969,7 +969,7 @@
   },
   {
     "key": "about.titleEmphasis",
-    "label": "Título — destaque vinho em negrito",
+    "label": "Título — destaque verde-musgo em negrito",
     "group": "Sobre a La Signé",
     "type": "text",
     "maxLength": 160,
@@ -977,7 +977,7 @@
   },
   {
     "key": "about.titleItalic",
-    "label": "Título — negrito + itálico vinho",
+    "label": "Título — negrito + itálico verde-musgo",
     "group": "Sobre a La Signé",
     "type": "textarea",
     "maxLength": 220,
@@ -1045,7 +1045,7 @@
     "group": "Contato / CTA final",
     "type": "text",
     "maxLength": 220,
-    "default": "É sobre ter tranquilidade de saber de onde vêm os"
+    "default": "É sobre ter tranquilidade de saber de onde vêm"
   },
   {
     "key": "contact.headlineStrong",

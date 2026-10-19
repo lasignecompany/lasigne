@@ -6,29 +6,29 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>La Signé | Mais clientes certos. Menos dependência de indicação.</title>
 <meta content="A La Signé ajuda negócios de serviço de alto valor a atrair pessoas com perfil e orçamento, estruturar ofertas e criar outras formas de trazer novos contratos além da indicação." name="description"/>
-<meta content="#241016" name="theme-color"/>
+<meta content="#3E5A3C" name="theme-color"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
     :root{
-      --wine-950:#1d0b10;
-      --wine-900:#2b1018;
-      --wine-800:#3a1420;
-      --wine-700:#5a1f31;
-      --wine-600:#7d3047;
-      --ink:#21191a;
-      --ink-soft:#5d5355;
+      --forest-950:#2B1F14;
+      --forest-900:#3F4F3A;
+      --forest-800:#3E5A3C;
+      --forest-700:#6B7F52;
+      --forest-600:#7A8F6B;
+      --ink:#2B1F14;
+      --ink-soft:#665B4E;
       --cream:#f5f0e8;
       --ivory:#fcfaf6;
       --paper:#fffdf9;
-      --rose:#eadbd8;
-      --line:rgba(56,35,38,.12);
+      --rose:#EADFCC;
+      --line:rgba(74,56,42,.12);
       --gold-deep:#8a682c;
       --gold:#b89248;
       --gold-light:#d6bd7a;
       --gold-pale:#eee0bb;
-      --shadow:0 20px 60px rgba(36,16,22,.10);
+      --shadow:0 20px 60px rgba(43,31,20,.10);
       --serif:'Newsreader', Georgia, serif;
       --sans:'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --max:1180px;
@@ -49,7 +49,7 @@
     .eyebrow.dark{color:var(--gold-deep)}
     .kicker{font-size:12px;text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:var(--gold-deep)}
 
-    .navShell{position:sticky;top:0;z-index:40;background:rgba(29,11,16,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .navShell{position:sticky;top:0;z-index:40;background:rgba(43,31,20,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
     .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px;color:white}
     .brand{font-family:var(--serif);font-size:29px;letter-spacing:.02em;display:flex;gap:4px;align-items:baseline}
     .brand sup{font-family:var(--sans);font-size:8px;color:var(--gold-light);font-weight:700}
@@ -60,11 +60,11 @@
     .navCta{border:1px solid rgba(214,189,122,.78);color:#f3dfae}
     .btn:hover,.navCta:hover{transform:translateY(-2px)}
     .btn.gold{background:linear-gradient(135deg,#a98038 0%,#c7a55c 46%,#e2ca8e 100%);color:#201710;box-shadow:0 12px 30px rgba(184,146,72,.18)}
-    .btn.light{background:#fff;color:var(--wine-900)}
+    .btn.light{background:#fff;color:var(--forest-900)}
     .btn.ghost{border:1px solid rgba(255,255,255,.25);color:white}
-    .btn.ink{background:var(--wine-900);color:white}
+    .btn.ink{background:var(--forest-900);color:white}
 
-    .hero{position:relative;background:linear-gradient(115deg,var(--wine-950),var(--wine-900) 56%,#2f1d19 100%);color:white;overflow:hidden;padding:72px 0 52px}
+    .hero{position:relative;background:linear-gradient(115deg,var(--forest-950),var(--forest-900) 56%,#2B1F14 100%);color:white;overflow:hidden;padding:72px 0 52px}
     .hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(214,189,122,.09),transparent 35%);pointer-events:none}
     .heroGrid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:58px;align-items:center}
     .heroCopy{max-width:690px}
@@ -78,13 +78,13 @@
     @keyframes heroIn{from{opacity:.75;transform:translateY(12px)}to{opacity:1;transform:none}}
     .heroPhoto{position:absolute;inset:0 0 38px 28px;border-radius:34px 4px 34px 4px;overflow:hidden;border:1px solid rgba(255,255,255,.11);box-shadow:0 38px 90px rgba(0,0,0,.30)}
     .heroPhoto img{width:100%;height:100%;object-fit:cover;object-position:54% 48%;filter:saturate(.82) contrast(1.03)}
-    .heroPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,9,12,.06),rgba(19,9,12,.28));pointer-events:none}
-    .heroGoldMark{position:absolute;top:25px;right:-2px;width:90px;height:90px;border:1px solid rgba(214,189,122,.55);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:var(--gold-light);background:rgba(29,11,16,.70);backdrop-filter:blur(12px)}
+    .heroPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,31,20,.06),rgba(43,31,20,.28));pointer-events:none}
+    .heroGoldMark{position:absolute;top:25px;right:-2px;width:90px;height:90px;border:1px solid rgba(214,189,122,.55);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:var(--gold-light);background:rgba(43,31,20,.70);backdrop-filter:blur(12px)}
 
     .signalRail{position:relative;z-index:4;margin-top:-1px;background:var(--ivory);border-bottom:1px solid var(--line)}
     .signals{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:24px 0}
-    .signal{background:white;border:1px solid var(--line);border-radius:18px;padding:18px 18px;min-height:112px;box-shadow:0 7px 22px rgba(36,16,22,.04);display:flex;flex-direction:column;justify-content:space-between;transition:transform .18s ease,box-shadow .18s ease}
-    .signal:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(36,16,22,.07)}
+    .signal{background:white;border:1px solid var(--line);border-radius:18px;padding:18px 18px;min-height:112px;box-shadow:0 7px 22px rgba(43,31,20,.04);display:flex;flex-direction:column;justify-content:space-between;transition:transform .18s ease,box-shadow .18s ease}
+    .signal:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(43,31,20,.07)}
     .signal i{font-style:normal;font-family:var(--serif);font-size:18px;color:var(--gold-deep)}
     .signal strong{font-family:var(--serif);font-size:24px;line-height:1.18;font-weight:500;letter-spacing:-.015em}
 
@@ -96,20 +96,20 @@
 
     .problem{background:var(--ivory)}
     .problemLayout{display:grid;grid-template-columns:.9fr 1.1fr;gap:62px;align-items:stretch}
-    .problemPhoto{min-height:640px;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:#2c1719}
+    .problemPhoto{min-height:640px;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:#2B1F14}
     .problemPhoto img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:saturate(.85)}
-    .problemPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(28,10,15,.48));pointer-events:none}
+    .problemPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(43,31,20,.48));pointer-events:none}
     .photoCaption{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:white;font-family:var(--serif);font-size:31px;line-height:1.16;max-width:390px}
     .problemContent{padding:10px 0}
     .problemList{display:grid;gap:12px;margin-top:30px}
     .problemItem{display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start;padding:17px 18px;border:1px solid var(--line);border-radius:16px;background:white}
     .problemItem span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f2e7cd;color:var(--gold-deep);font-size:11px;font-weight:700}
-    .problemItem p{font-size:16px;line-height:1.62;color:#403638;margin:4px 0 0}
+    .problemItem p{font-size:16px;line-height:1.62;color:#4A382A;margin:4px 0 0}
     .costBox{margin-top:18px;padding:22px 24px;border-left:3px solid var(--gold);background:#f3ebe2;border-radius:0 16px 16px 0}
     .costBox b{font-size:11.5px;text-transform:uppercase;letter-spacing:.13em;color:var(--gold-deep)}
     .costBox p{font-family:var(--serif);font-size:25px;line-height:1.28;margin:8px 0 0}
 
-    .desire{background:linear-gradient(135deg,var(--wine-950),#2e171a);color:white;position:relative;overflow:hidden}
+    .desire{background:linear-gradient(135deg,var(--forest-950),#2B1F14);color:white;position:relative;overflow:hidden}
     .desire:before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;right:-160px;top:-160px;background:radial-gradient(circle,rgba(214,189,122,.16),transparent 70%)}
     .desire .sectionLabel{color:#d9bd79}
     .desire .sectionLead{color:rgba(255,255,255,.68)}
@@ -122,8 +122,8 @@
     .methodIntro{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:end;margin-bottom:38px}
     .methodIntro p{font-size:17px;line-height:1.78;color:var(--ink-soft);margin:0}
     .methodGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-    .methodCard{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;min-height:430px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(36,16,22,.04)}
-    .methodImage{height:160px;overflow:hidden;background:#2a1519}
+    .methodCard{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;min-height:430px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(43,31,20,.04)}
+    .methodImage{height:160px;overflow:hidden;background:#2B1F14}
     .methodImage img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) contrast(1.03)}
     .methodBody{padding:20px 20px 23px;display:flex;flex-direction:column;flex:1}
     .methodBody .n{font-size:11.5px;letter-spacing:.14em;color:var(--gold-deep);font-weight:700}
@@ -131,12 +131,12 @@
     .methodBody p{font-size:15.5px;line-height:1.72;color:var(--ink-soft);margin:0}
     .methodBody .line{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);font-size:12px;text-transform:uppercase;letter-spacing:.11em;color:var(--gold-deep)}
 
-    .offers{background:#241418;color:white}
+    .offers{background:#2B1F14;color:white}
     .offersHead{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:end;margin-bottom:34px}
     .offersHead p{margin:0;color:rgba(255,255,255,.80);font-size:17px;line-height:1.8}
     .offerGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
     .offer{position:relative;min-height:430px;padding:26px;background:#fff;color:var(--ink);border-radius:20px;display:flex;flex-direction:column;overflow:hidden}
-    .offer.featured{background:linear-gradient(160deg,#4b1a29,#2d1119);color:white;border:1px solid rgba(214,189,122,.28)}
+    .offer.featured{background:linear-gradient(160deg,#3E5A3C,#2B1F14);color:white;border:1px solid rgba(214,189,122,.28)}
     .offer:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-light),var(--gold-deep))}
     .offerLabel{font-size:11.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold-deep);font-weight:700}
     .featured .offerLabel{color:#d9bd79}
@@ -163,24 +163,24 @@
 
     .about{background:var(--cream)}
     .aboutCard{display:grid;grid-template-columns:.88fr 1.12fr;overflow:hidden;border-radius:28px;background:white;border:1px solid var(--line);box-shadow:var(--shadow)}
-    .aboutVisual{min-height:480px;background:linear-gradient(145deg,#2b1219,#4a1a29);position:relative;display:flex;align-items:flex-end;padding:32px;color:white;overflow:hidden}
+    .aboutVisual{min-height:480px;background:linear-gradient(145deg,#2B1F14,#3E5A3C);position:relative;display:flex;align-items:flex-end;padding:32px;color:white;overflow:hidden}
     .aboutVisual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.46;filter:saturate(.75)}
-    .aboutVisual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,7,11,.1),rgba(20,7,11,.72))}
+    .aboutVisual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,31,20,.10),rgba(43,31,20,.72))}
     .aboutQuote{position:relative;z-index:2;font-family:var(--serif);font-size:40px;line-height:1.18;max-width:500px}
     .aboutText{padding:48px}
     .aboutText h2{font-family:var(--serif);font-size:52px;line-height:1.08;letter-spacing:-.025em;font-weight:500;margin:13px 0 20px}
     .aboutText p{font-size:17px;line-height:1.84;color:var(--ink-soft);margin:0 0 16px}
     .founder{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
     .founder b{display:block;font-size:14px;margin-bottom:8px}
-    .founder span{font-size:14px;line-height:1.75;color:#74696b}
+    .founder span{font-size:14px;line-height:1.75;color:#74695B}
 
-    .cta{background:linear-gradient(120deg,var(--wine-950),#35151d);color:white;padding:84px 0}
+    .cta{background:linear-gradient(120deg,var(--forest-950),#3F4F3A);color:white;padding:84px 0}
     .ctaGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
     .cta h2{font-family:var(--serif);font-size:clamp(48px,5.7vw,76px);line-height:1.01;letter-spacing:-.04em;font-weight:400;margin:12px 0 0;text-wrap:balance}
     .cta h2 span{color:#e4c77f}
     .cta p{font-size:17px;line-height:1.82;color:rgba(255,255,255,.78);margin:0 0 22px}
 
-    footer{background:#16090d;color:white;padding:26px 0}
+    footer{background:#111111;color:white;padding:26px 0}
     .footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
     .footer small{font-size:12px;color:rgba(255,255,255,.54);letter-spacing:.04em}
 
@@ -232,12 +232,12 @@
 .whatsDirect{display:inline-flex;margin-top:4px;color:#f1d99f;font-size:14px;font-weight:700;border-bottom:1px solid rgba(241,217,159,.42);padding-bottom:4px}
 .leadForm{background:#fff;color:var(--ink);border-radius:22px;padding:28px;display:grid;gap:18px;box-shadow:0 24px 60px rgba(0,0,0,.18)}
 .fieldRow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.leadForm label{display:grid;gap:8px;font-size:13px;font-weight:700;color:#3d3335}
-.leadForm input,.leadForm select,.leadForm textarea{width:100%;border:1px solid rgba(56,35,38,.18);background:#fcfaf6;color:var(--ink);border-radius:12px;padding:14px 15px;font-family:var(--sans);font-size:16px;line-height:1.45;outline:none;transition:border-color .2s ease,box-shadow .2s ease}
+.leadForm label{display:grid;gap:8px;font-size:13px;font-weight:700;color:#4A382A}
+.leadForm input,.leadForm select,.leadForm textarea{width:100%;border:1px solid rgba(74,56,42,.18);background:#fcfaf6;color:var(--ink);border-radius:12px;padding:14px 15px;font-family:var(--sans);font-size:16px;line-height:1.45;outline:none;transition:border-color .2s ease,box-shadow .2s ease}
 .leadForm textarea{resize:vertical;min-height:118px}
 .leadForm input:focus,.leadForm select:focus,.leadForm textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,146,72,.14)}
 .submitBtn{border:0;cursor:pointer;width:100%;margin-top:2px}
-.formNote{font-size:12.5px;line-height:1.55;color:#75696b}
+.formNote{font-size:12.5px;line-height:1.55;color:#74695B}
 
 @media(max-width:1050px){.contactGrid{grid-template-columns:1fr;gap:34px}}
 @media(max-width:720px){
@@ -538,7 +538,7 @@
   min-height:360px;
   display:flex;
   flex-direction:column;
-  box-shadow:0 8px 28px rgba(36,16,22,.05);
+  box-shadow:0 8px 28px rgba(43,31,20,.05);
   overflow:hidden;
 }
 .testimonialCard:before{
@@ -594,7 +594,7 @@
   line-height:1.55;
   text-transform:uppercase;
   letter-spacing:.1em;
-  color:#8a7e80;
+  color:#74695B;
 }
 
 @media(min-width:721px){
@@ -639,10 +639,10 @@
 .testimonialGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
 .testimonialCard{
   background:rgba(255,255,255,.92);
-  border:1px solid rgba(79,55,48,.10);
+  border:1px solid rgba(74,56,42,.10);
   border-radius:30px;
   padding:26px 24px 24px;
-  box-shadow:0 18px 48px rgba(36,16,22,.06);
+  box-shadow:0 18px 48px rgba(43,31,20,.06);
   min-height:100%;
   display:flex;
   flex-direction:column;
@@ -650,7 +650,7 @@
 .testimonialPerson{display:flex;align-items:center;gap:14px;margin-bottom:18px}
 .testimonialAvatar{
   width:72px;height:72px;border-radius:22px;object-fit:cover;flex:0 0 72px;
-  border:1px solid rgba(184,146,72,.24);box-shadow:0 8px 20px rgba(36,16,22,.08)
+  border:1px solid rgba(184,146,72,.24);box-shadow:0 8px 20px rgba(43,31,20,.08)
 }
 .testimonialName{font-family:var(--serif);font-size:25px;line-height:1.05;color:var(--ink)}
 .testimonialRole{margin-top:4px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep);font-weight:700}
@@ -659,13 +659,13 @@
 .testimonialQuote{
   margin-top:auto;
   background:#f7f2ec;
-  border:1px solid rgba(79,55,48,.08);
+  border:1px solid rgba(74,56,42,.08);
   border-radius:20px;
   padding:18px 18px 16px;
   font-family:var(--serif);
   font-size:23px;
   line-height:1.34;
-  color:#2e1f24;
+  color:#4A382A;
 }
 .testimonialTag{
   display:inline-flex;align-items:center;align-self:flex-start;gap:8px;
@@ -749,10 +749,10 @@
   display:flex;
   flex-direction:column;
   background:rgba(255,255,255,.94);
-  border:1px solid rgba(71,43,51,.10);
+  border:1px solid rgba(74,56,42,.10);
   border-radius:26px;
   padding:24px;
-  box-shadow:0 16px 42px rgba(36,16,22,.055);
+  box-shadow:0 16px 42px rgba(43,31,20,.055);
 }
 .testimonialPerson{
   display:flex;
@@ -769,7 +769,7 @@
   object-fit:cover;
   border-radius:18px;
   border:1px solid rgba(184,146,72,.22);
-  box-shadow:0 6px 18px rgba(36,16,22,.08);
+  box-shadow:0 6px 18px rgba(43,31,20,.08);
 }
 .testimonialIdentity{
   min-width:0;
@@ -808,13 +808,13 @@
   margin:auto 0 0;
   padding:19px 18px;
   background:#f8f4ee;
-  border:1px solid rgba(71,43,51,.08);
+  border:1px solid rgba(74,56,42,.08);
   border-radius:18px;
   font-family:var(--serif);
   font-size:21px;
   line-height:1.35;
   font-style:normal;
-  color:#2d1e23;
+  color:#4A382A;
 }
 @media(max-width:1060px){
   .testimonialGrid{
@@ -908,10 +908,10 @@
 
 /* V32 — variação cromática + destaque final */
 .desire{
-  background:#481927;
+  background:#3E5A3C;
 }
 .offers{
-  background:#481927;
+  background:#3E5A3C;
 }
 
 /* No CTA final, o primeiro trecho permanece dourado e o resultado desejado ganha branco */
@@ -922,7 +922,7 @@
   color:#ffffff;
 }
 
-/* Garante contraste dos títulos e textos nas duas seções vinho */
+/* Garante contraste dos títulos e textos nas seções escuras */
 .desire .sectionTitle,
 .desire .sectionLabel,
 .desire .sectionLead,
@@ -936,11 +936,11 @@
 
 /* V33 — destaques cromáticos solicitados */
 .goldAccent{color:var(--gold-light) !important;}
-.wineAccent{color:#481927 !important;}
+.organicAccent{color:#3E5A3C !important;}
 
-/* CTA final em vinho sólido */
+/* CTA final em verde profundo */
 .cta{
-  background:#481927 !important;
+  background:#3E5A3C !important;
 }
 
 /* "O que precisa acontecer" em dourado */
@@ -948,14 +948,14 @@
   color:var(--gold-light) !important;
 }
 
-/* Título do método: destaque vinho */
-.method .sectionTitle .wineAccent{
-  color:#481927 !important;
+/* Título do método: destaque orgânico */
+.method .sectionTitle .organicAccent{
+  color:#3E5A3C !important;
 }
 
-/* Título institucional: trecho final em vinho */
-.aboutText h2 .wineAccent{
-  color:#481927 !important;
+/* Título institucional: trecho final orgânico */
+.aboutText h2 .organicAccent{
+  color:#3E5A3C !important;
 }
 
 /* Título das ofertas: trecho "momento de negócio:" em dourado */
@@ -980,12 +980,12 @@
   color:var(--gold-light) !important;
 }
 
-.method .sectionTitle .wineAccent{
-  color:#481927 !important;
+.method .sectionTitle .organicAccent{
+  color:#3E5A3C !important;
 }
 
 .aboutTitleEmphasis{
-  color:#481927 !important;
+  color:#3E5A3C !important;
   font-weight:700;
 }
 .aboutTitleItalic{
@@ -1034,11 +1034,11 @@
   font-weight:400;
 }
 .methodTitleStrong{
-  color:#481927 !important;
+  color:#3E5A3C !important;
   font-weight:700;
 }
 .methodTitleItalic{
-  color:#481927 !important;
+  color:#3E5A3C !important;
   font-style:italic;
   font-weight:400;
 }
@@ -1055,12 +1055,12 @@
 .photoCaption em[data-content-key="problem.photoCaptionAccent"]{color:var(--gold-light) !important;font-style:italic !important;font-weight:400 !important;}
 .desire .sectionTitle strong[data-content-key="desire.titleAccent"]{color:var(--gold-light) !important;font-weight:700 !important;font-style:normal !important;}
 .method .sectionTitle .methodIntroStrong{font-weight:700 !important;color:inherit !important;}
-.method .sectionTitle strong[data-content-key="method.titleStrong"]{color:#481927 !important;font-weight:700 !important;font-style:normal !important;}
-.method .sectionTitle em[data-content-key="method.titleItalic"]{color:#481927 !important;font-style:italic !important;font-weight:400 !important;}
+.method .sectionTitle strong[data-content-key="method.titleStrong"]{color:#3E5A3C !important;font-weight:700 !important;font-style:normal !important;}
+.method .sectionTitle em[data-content-key="method.titleItalic"]{color:#3E5A3C !important;font-style:italic !important;font-weight:400 !important;}
 .offers .sectionTitle em[data-content-key="offers.titleAccent"]{color:var(--gold-light) !important;font-style:italic !important;font-weight:400 !important;}
-.aboutText h2 em[data-content-key="about.titleItalic"]{color:#481927 !important;font-style:italic !important;font-weight:400 !important;}
+.aboutText h2 em[data-content-key="about.titleItalic"]{color:#3E5A3C !important;font-style:italic !important;font-weight:400 !important;}
 .contactIntro h2 [data-content-key="contact.headlineAccent"]{color:#fff !important;font-style:italic !important;}
-.questionsGrid .questionPhoto{position:sticky;top:104px;min-height:0 !important;height:auto !important;aspect-ratio:auto !important;overflow:hidden;background:#211014;}
+.questionsGrid .questionPhoto{position:sticky;top:104px;min-height:0 !important;height:auto !important;aspect-ratio:auto !important;overflow:hidden;background:#2B1F14;}
 .questionsGrid .questionPhoto img{display:block !important;width:100% !important;height:auto !important;max-height:none !important;object-fit:contain !important;object-position:center center !important;}
 @media(max-width:900px){.questionsGrid .questionPhoto{position:relative;top:auto;min-height:0 !important;height:auto !important;aspect-ratio:auto !important}.questionsGrid .questionPhoto img{width:100% !important;height:auto !important}}
 
@@ -1076,7 +1076,7 @@
 }
 
 .aboutText h2 .aboutTitleBoldWine{
-  color:#481927 !important;
+  color:#3E5A3C !important;
   font-weight:700 !important;
   font-style:normal !important;
 }
@@ -1128,10 +1128,402 @@
   font-weight:700 !important;
 }
 .aboutText h2 .aboutTitleBoldWine em{
-  color:#481927 !important;
+  color:#3E5A3C !important;
   font-style:italic !important;
   font-weight:700 !important;
 }
+
+
+
+/* V42 — La Signé | Luxo Natural + Elegância Orgânica
+   Atualização cromática e material alinhada ao guia visual 2026.
+   Copy, arquitetura, conteúdo editável, depoimentos e fluxo comercial preservados. */
+:root{
+  --forest-950:#2B1F14;
+  --forest-900:#3F4F3A;
+  --forest-800:#3E5A3C;
+  --forest-700:#6B7F52;
+  --forest-600:#7A8F6B;
+  --ink:#2B1E16;
+  --ink-soft:#665B4E;
+  --cream:#F8F2E9;
+  --ivory:#F6F2EC;
+  --paper:#FFFDF8;
+  --rose:#EADFCC;
+  --line:rgba(74,56,42,.14);
+  --gold-deep:#967541;
+  --gold:#C9A263;
+  --gold-light:#D4B98F;
+  --gold-pale:#EDE2D1;
+  --shadow:0 20px 60px rgba(43,31,20,.11);
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --moss:#3E5A3C;
+  --olive:#6B7F52;
+  --sage:#7A8F6B;
+  --espresso:#2B1F14;
+  --brown:#4A382A;
+  --champagne:#D4B98F;
+}
+
+body{
+  background:var(--cream);
+  color:var(--ink);
+}
+::selection{background:rgba(107,127,82,.24);color:var(--espresso)}
+
+/* Dourado deixa de funcionar como gradiente metálico dominante. */
+.gold-text{
+  background:none !important;
+  -webkit-background-clip:initial !important;
+  background-clip:initial !important;
+  color:var(--champagne) !important;
+}
+.goldAccent{color:var(--champagne) !important}
+.organicAccent{color:var(--moss) !important}
+
+/* Navegação: musgo escuro, discreta e editorial. */
+.navShell{
+  background:rgba(43,52,36,.93) !important;
+  border-bottom:1px solid rgba(248,242,233,.10) !important;
+  box-shadow:0 10px 30px rgba(43,31,20,.06);
+}
+.navLinks{color:rgba(248,242,233,.80)}
+.navLinks a:not(.navCta):hover{color:#fffdf8}
+.navCta{
+  border-color:rgba(212,185,143,.72) !important;
+  color:#F8F2E9 !important;
+  background:rgba(248,242,233,.035);
+}
+
+/* Hero: musgo + espresso. */
+.hero{
+  background:
+    radial-gradient(circle at 78% 14%,rgba(212,185,143,.11),transparent 30%),
+    linear-gradient(118deg,#26392A 0%,#3E5A3C 54%,#2B1F14 118%) !important;
+}
+.hero:after{
+  background:
+    radial-gradient(circle at 82% 22%,rgba(212,185,143,.10),transparent 33%),
+    linear-gradient(180deg,rgba(43,31,20,0),rgba(43,31,20,.08)) !important;
+}
+.hero h1 .heroHeadlineStrong,
+.hero h1 .heroHeadlineItalic{
+  color:#F2DFC0 !important;
+}
+.heroSub .goldAccent{color:var(--champagne) !important}
+.heroPhoto{
+  border-color:rgba(248,242,233,.13) !important;
+  box-shadow:0 38px 90px rgba(23,31,22,.31) !important;
+}
+.heroPhoto img{
+  filter:saturate(.72) contrast(1.04) brightness(.92) sepia(.06) !important;
+}
+.heroPhoto:after{
+  background:linear-gradient(180deg,rgba(62,90,60,.03),rgba(43,31,20,.33)) !important;
+}
+.heroGoldMark{
+  border-color:rgba(212,185,143,.60) !important;
+  color:var(--champagne) !important;
+  background:rgba(43,31,20,.68) !important;
+}
+
+/* Botões: champagne sólido, sem foil/gradiente metálico. */
+.btn.gold{
+  background:var(--champagne) !important;
+  color:var(--espresso) !important;
+  box-shadow:0 12px 30px rgba(74,56,42,.14) !important;
+}
+.btn.gold:hover{box-shadow:0 16px 34px rgba(43,31,20,.18) !important}
+.btn.ink{background:var(--moss) !important;color:#fffdf8 !important}
+
+/* Trilho de resultados */
+.signalRail{background:var(--ivory) !important;border-bottom-color:var(--line) !important}
+.signalIntro{color:var(--moss) !important}
+.signal{
+  background:rgba(255,253,248,.94) !important;
+  border-color:rgba(74,56,42,.13) !important;
+  box-shadow:0 7px 22px rgba(43,31,20,.04) !important;
+}
+.signal:hover{box-shadow:0 15px 34px rgba(43,31,20,.08) !important}
+.signal i{color:var(--moss) !important}
+
+/* Seções claras: marfim/off-white e materialidade suave. */
+.problem{background:var(--ivory) !important}
+.questions{background:#F1EAE0 !important}
+.method{background:var(--cream) !important}
+.about{background:linear-gradient(180deg,#F8F2E9 0%,#F3ECE2 100%) !important}
+.testimonials{background:linear-gradient(180deg,#F6F2EC 0%,#F1EAE0 100%) !important}
+.sectionLabel,.kicker,.eyebrow.dark{color:var(--moss) !important}
+.eyebrow{color:var(--champagne) !important}
+.eyebrow:before{background:var(--champagne) !important}
+
+/* Imagens atuais permanecem porque demonstram trabalho real; o tratamento passa a ser orgânico/terroso. */
+.problemPhoto{background:var(--espresso) !important;box-shadow:var(--shadow) !important}
+.problemPhoto img{
+  filter:saturate(.68) contrast(1.04) brightness(.94) sepia(.07) !important;
+}
+.problemPhoto:after{
+  background:linear-gradient(180deg,rgba(62,90,60,.02) 44%,rgba(43,31,20,.58)) !important;
+}
+.photoCaption .photoCaptionAccentStrong{color:#F2DFC0 !important}
+.problemItem{
+  background:rgba(255,253,248,.95) !important;
+  border-color:rgba(74,56,42,.13) !important;
+}
+.problemItem span{
+  background:#E8E1D4 !important;
+  color:var(--moss) !important;
+}
+.costBox{
+  border-left-color:var(--moss) !important;
+  background:#EDE2D1 !important;
+}
+.costBox b{color:var(--moss) !important}
+
+/* Desejo: bloco de presença em verde-musgo. */
+.desire{
+  background:
+    radial-gradient(circle at 88% 8%,rgba(212,185,143,.14),transparent 32%),
+    linear-gradient(135deg,#344D35 0%,#3E5A3C 62%,#314331 100%) !important;
+}
+.desire:before{background:radial-gradient(circle,rgba(212,185,143,.12),transparent 70%) !important}
+.desire .sectionLabel{color:#E2C89B !important}
+.desire .sectionLead{color:rgba(248,242,233,.76) !important}
+.desire .sectionTitle{color:#FFFDF8 !important}
+.desire .sectionTitle .goldAccent{color:#F2DFC0 !important}
+.desireCard{
+  background:#FFFDF8 !important;
+  border-color:rgba(248,242,233,.78) !important;
+  box-shadow:0 12px 30px rgba(43,31,20,.12) !important;
+}
+.desireCard small{color:var(--moss) !important}
+
+/* Método: destaques em musgo. */
+.method .sectionTitle strong[data-content-key="method.titleStrong"],
+.method .sectionTitle em[data-content-key="method.titleItalic"],
+.methodTitleStrong,.methodTitleItalic{
+  color:var(--moss) !important;
+}
+.methodCard{
+  background:#FFFDF8 !important;
+  border-color:rgba(74,56,42,.13) !important;
+  box-shadow:0 8px 24px rgba(43,31,20,.045) !important;
+}
+.methodImage{background:var(--espresso) !important}
+.methodImage img{
+  filter:saturate(.70) contrast(1.04) brightness(.95) sepia(.06) !important;
+}
+.methodBody .n,.methodBody .line{color:var(--moss) !important}
+
+/* Resultados de clientes */
+.testimonialCard{
+  background:rgba(255,253,248,.96) !important;
+  border-color:rgba(74,56,42,.11) !important;
+  box-shadow:0 16px 42px rgba(43,31,20,.055) !important;
+}
+.testimonialCard:before{background:var(--moss) !important}
+.testimonialAvatar{border-color:rgba(107,127,82,.28) !important}
+.testimonialRole{color:var(--moss) !important}
+.testimonialQuote{
+  background:#F1E9DE !important;
+  border-color:rgba(74,56,42,.09) !important;
+  color:var(--espresso) !important;
+}
+.testimonialTag{color:var(--moss) !important}
+.testimonialTag:before{background:var(--moss) !important}
+
+/* Ofertas: espresso profundo com oferta principal em musgo. */
+.offers{
+  background:
+    radial-gradient(circle at 8% 5%,rgba(107,127,82,.13),transparent 28%),
+    var(--espresso) !important;
+}
+.offers .sectionTitle,.offersHead p{color:#FFFDF8 !important}
+.offers .sectionTitle .goldAccent{color:var(--champagne) !important}
+.offer{
+  background:#FFFDF8 !important;
+  color:var(--ink) !important;
+}
+.offer:before{background:var(--moss) !important}
+.offerLabel,.offerResult b,.offerCta{color:var(--moss) !important}
+.offer.featured{
+  background:linear-gradient(155deg,#4B6848 0%,#334933 100%) !important;
+  border-color:rgba(212,185,143,.24) !important;
+  color:#FFFDF8 !important;
+}
+.offer.featured:before{background:var(--champagne) !important}
+.featured .offerLabel,.featured .offerResult b,.featured .offerCta{color:#F2DFC0 !important}
+.featured p{color:rgba(248,242,233,.78) !important}
+.featured .offerResult{border-color:rgba(248,242,233,.15) !important}
+
+/* Diagnóstico */
+.questionsGrid .questionPhoto{background:var(--espresso) !important}
+.questionsGrid .questionPhoto img{
+  filter:saturate(.72) contrast(1.02) brightness(.97) sepia(.04) !important;
+}
+.q span:first-child{color:var(--moss) !important}
+
+/* Institucional */
+.aboutCard{
+  background:#FFFDF8 !important;
+  border-color:rgba(74,56,42,.13) !important;
+  box-shadow:var(--shadow) !important;
+}
+.aboutVisual{
+  background:linear-gradient(145deg,#2F4932,#2B1F14) !important;
+}
+.aboutVisual img{
+  opacity:.55 !important;
+  filter:saturate(.66) contrast(1.04) brightness(.91) sepia(.05) !important;
+}
+.aboutVisual:after{
+  background:linear-gradient(180deg,rgba(62,90,60,.08),rgba(43,31,20,.78)) !important;
+}
+.aboutQuote .aboutQuoteAccent,.aboutQuote .aboutQuoteStrong{color:#F2DFC0 !important}
+.aboutText h2 .aboutTitleEmphasis,
+.aboutText h2 .aboutTitleBoldWine,
+.aboutText h2 .aboutTitleBoldWine em,
+.aboutText h2 em[data-content-key="about.titleItalic"]{
+  color:var(--moss) !important;
+}
+.founder{border-top-color:rgba(74,56,42,.13) !important}
+.founder span{color:#74695B !important}
+
+/* CTA final: musgo profundo e formulário off-white. */
+.cta{
+  background:
+    radial-gradient(circle at 92% 8%,rgba(212,185,143,.12),transparent 28%),
+    linear-gradient(120deg,#2F4932 0%,#3E5A3C 64%,#2B1F14 120%) !important;
+}
+.contactIntro h2 [data-content-key="contact.headlineLead"]{color:#E6D2AE !important}
+.contactIntro h2 .contactHeadlineStrong,
+.contactIntro h2 .contactHeadlineItalic{color:#FFFDF8 !important}
+.contactIntro p{color:rgba(248,242,233,.80) !important}
+.whatsDirect{color:#F2DFC0 !important;border-bottom-color:rgba(212,185,143,.42) !important}
+.leadForm{
+  background:#FFFDF8 !important;
+  color:var(--ink) !important;
+  box-shadow:0 24px 60px rgba(43,31,20,.18) !important;
+}
+.leadForm label{color:var(--brown) !important}
+.leadForm input,.leadForm select,.leadForm textarea{
+  border-color:rgba(74,56,42,.18) !important;
+  background:#F8F2E9 !important;
+}
+.leadForm input:focus,.leadForm select:focus,.leadForm textarea:focus{
+  border-color:var(--olive) !important;
+  box-shadow:0 0 0 3px rgba(107,127,82,.15) !important;
+}
+.formNote{color:#74695B !important}
+
+footer{background:#20180F !important}
+.footer small[data-content-key="footer.copy"]{color:var(--champagne) !important}
+
+/* Linha e sombras mais materiais, menos rosadas. */
+.sectionLead{color:var(--ink-soft) !important}
+.problemItem p,.methodBody p,.offer p,.testimonialContext{color:var(--ink-soft) !important}
+
+/* Pequeno repertório orgânico sem transformar a página em decoração botânica. */
+.heroCopy:after,
+.aboutText:before{
+  content:"";
+  display:block;
+  width:52px;
+  height:1px;
+  margin-top:28px;
+  background:linear-gradient(90deg,var(--champagne),rgba(212,185,143,0));
+}
+.aboutText:before{margin:0 0 24px;background:linear-gradient(90deg,var(--moss),rgba(62,90,60,0))}
+
+@media(max-width:720px){
+  .hero{padding-top:42px !important}
+  .heroPhoto img,.problemPhoto img,.methodImage img,.aboutVisual img{filter:saturate(.72) contrast(1.03) brightness(.95) sepia(.04) !important}
+  .heroGoldMark{background:rgba(43,31,20,.72) !important}
+  .heroCopy:after{margin-top:22px}
+}
+
+
+/* V44 — correção pontual solicitada
+   Mantém toda a direção visual da V42.
+   Única mudança cromática: faixa superior da navegação/logo em preto elegante.
+   O HERO permanece verde-musgo exatamente como na V42.
+*/
+.navShell{
+  background:rgba(17,17,17,.96) !important;
+  border-bottom:1px solid rgba(248,242,233,.10) !important;
+  box-shadow:0 10px 30px rgba(17,17,17,.10) !important;
+}
+
+
+/* V46 — refinamento visual pontual
+   Mantém estrutura, copy e distribuição cromática da V45.
+   Ajustes: hero verde mais profundo; CTA superior verde; tipografia volta ao padrão visual do site publicado. */
+:root{
+  --serif:'Newsreader', Georgia, serif !important;
+}
+
+/* Barra superior permanece preta elegante. */
+.navShell{
+  background:rgba(17,17,17,.97) !important;
+  border-bottom:1px solid rgba(248,242,233,.10) !important;
+}
+
+/* CTA do topo: preenchimento verde da própria paleta, com contraste claro. */
+.navCta{
+  background:#3E5A3C !important;
+  border-color:#6B7F52 !important;
+  color:#F8F2E9 !important;
+  box-shadow:0 8px 24px rgba(0,0,0,.18) !important;
+}
+.navCta:hover{
+  background:#6B7F52 !important;
+  border-color:#7A8F6B !important;
+  color:#FFFDF8 !important;
+}
+
+/* Hero: verde mais escuro e profundo. O musgo aparece como luz, não como bloco chapado. */
+.hero{
+  background:
+    radial-gradient(circle at 78% 16%,rgba(107,127,82,.18),transparent 31%),
+    linear-gradient(118deg,#111813 0%,#1F2D21 38%,#26392A 64%,#3E5A3C 88%,#2B1F14 124%) !important;
+}
+.hero:after{
+  background:
+    radial-gradient(circle at 82% 20%,rgba(212,185,143,.075),transparent 29%),
+    linear-gradient(180deg,rgba(17,24,19,0),rgba(17,24,19,.18)) !important;
+}
+.heroPhoto{
+  box-shadow:0 38px 96px rgba(8,12,9,.36) !important;
+}
+
+/* Tipografia: mesmos tamanhos aprovados da versão publicada. */
+@media (min-width:721px){
+  h1{font-size:clamp(48px,5.15vw,70px) !important;line-height:1.04 !important;letter-spacing:-.025em !important;max-width:650px !important}
+  .sectionTitle{font-size:clamp(38px,4.05vw,56px) !important;line-height:1.10 !important;letter-spacing:-.02em !important}
+  .questionCopy h2{font-size:clamp(38px,4vw,54px) !important;line-height:1.07 !important;letter-spacing:-.025em !important}
+  .aboutText h2{font-size:clamp(40px,4.15vw,56px) !important;line-height:1.10 !important}
+  .contactIntro h2{font-size:clamp(40px,4.3vw,58px) !important;line-height:1.08 !important}
+  .cta h2{font-size:clamp(42px,4.6vw,62px) !important;line-height:1.05 !important;letter-spacing:-.03em !important}
+}
+@media (max-width:720px){
+  h1{font-size:clamp(34px,9.2vw,42px) !important;line-height:1.08 !important;letter-spacing:-.02em !important}
+  .heroSub{font-size:15.5px !important}
+}
+
+
+/* V47 — ajustes cromáticos pontuais solicitados */
+.contactIntro h2 .contactHeadlineSameColor,
+.contactIntro h2 .contactHeadlineStrong,
+.contactIntro h2 .contactHeadlineItalic{color:#FFFDF8 !important;}
+.aboutText h2 [data-content-key="about.titleLead"],
+.aboutText h2 .aboutTitleEmphasis{color:#111111 !important;}
+.method .sectionTitle em[data-content-key="method.titleItalic"],
+.methodTitleItalic{color:#111111 !important;}
+.hero h1 .heroHeadlineItalic{color:#FFFDF8 !important;}
+.desire .sectionTitle .desireTitleStrongAccent,
+.desire .sectionTitle .desireTitleStrongAccent em,
+.desire .sectionTitle .goldAccent{color:#FFFDF8 !important;}
 
 </style>
 </head>
@@ -1287,9 +1679,9 @@
             <div class="testimonialRole" data-content-key="testimonials.card2.meta">Treinador de fitness</div>
           </div>
         </div>
-        <h3 data-content-key="testimonials.card2.title">Novos clientes com um funil novo</h3>
-        <p class="testimonialContext" data-content-key="testimonials.card2.context">Depois de duas mentorias e da implementação do novo funil, Deividas voltou com novos clientes fechados.</p>
-        <blockquote class="testimonialQuote" data-content-key="testimonials.card2.quote">“Fechei dois clientes depois de duas consultorias e um funil novo de aquisição.”</blockquote>
+        <h3 data-content-key="testimonials.card2.title">3 clientes de alto valor na mesma semana</h3>
+        <p class="testimonialContext" data-content-key="testimonials.card2.context">Depois da conversa sobre o negócio, Deividas relatou o fechamento de três clientes de alto valor naquela mesma semana.</p>
+        <blockquote class="testimonialQuote" data-content-key="testimonials.card2.quote">“Fechei 3 clientes de alto valor na mesma semana que conversamos sobre meu negócio.”</blockquote>
       </article>
     
       <article class="testimonialCard">
@@ -1358,7 +1750,7 @@
 <div class="wrap contactGrid">
 <div class="contactIntro">
 <div class="eyebrow" data-content-key="contact.eyebrow">O resultado que buscamos construir com você</div>
-<h2><span data-content-key="contact.headlineLead">É sobre ter tranquilidade de saber de onde vêm os</span> <strong class="contactHeadlineStrong" data-content-key="contact.headlineStrong">próximos clientes</strong>, <em class="contactHeadlineItalic" data-content-key="contact.headlineItalic">mês após mês.</em></h2>
+<h2><span data-content-key="contact.headlineLead">É sobre ter tranquilidade de saber de onde vêm</span> <span class="contactHeadlineSameColor">os </span><strong class="contactHeadlineStrong" data-content-key="contact.headlineStrong">próximos clientes</strong>, <em class="contactHeadlineItalic" data-content-key="contact.headlineItalic">mês após mês.</em></h2>
 <p data-content-key="contact.intro">Conte rapidamente o que está acontecendo hoje. Nossa equipe recebe suas respostas no WhatsApp e começa a conversa já entendendo o seu momento e o resultado que você quer construir.</p>
 <a class="whatsDirect" data-content-key="contact.whatsappCta" href="https://wa.me/5519982933000?text=Ol%C3%A1%2C%20equipe%20La%20Sign%C3%A9.%20Quero%20conversar%20sobre%20como%20trazer%20mais%20clientes%20com%20perfil%20para%20o%20meu%20neg%C3%B3cio." rel="noopener" target="_blank">Quero falar com a La Signé no WhatsApp →</a>
 </div>

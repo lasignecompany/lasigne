@@ -154,7 +154,7 @@ export const DEFAULT_CONTENT = {
   },
   "contact": {
     "eyebrow": "O resultado que buscamos construir com você",
-    "headlineLead": "É sobre ter tranquilidade de saber de onde vêm os",
+    "headlineLead": "É sobre ter tranquilidade de saber de onde vêm",
     "intro": "Conte rapidamente o que está acontecendo hoje. Nossa equipe recebe suas respostas no WhatsApp e começa a conversa já entendendo o seu momento e o resultado que você quer construir.",
     "whatsappCta": "Quero falar com a La Signé no WhatsApp →",
     "submitCta": "Quero atrair os clientes certos →",
@@ -180,9 +180,9 @@ export const DEFAULT_CONTENT = {
     },
     "card2": {
       "label": "Deividas",
-      "title": "Novos clientes com um funil novo",
-      "context": "Depois de duas mentorias e da implementação do novo funil, Deividas voltou com novos clientes fechados.",
-      "quote": "“Fechei dois clientes depois de duas consultorias e um funil novo de aquisição.”",
+      "title": "3 clientes de alto valor na mesma semana",
+      "context": "Depois da conversa sobre o negócio, Deividas relatou o fechamento de três clientes de alto valor naquela mesma semana.",
+      "quote": "“Fechei 3 clientes de alto valor na mesma semana que conversamos sobre meu negócio.”",
       "meta": "Treinador de fitness"
     },
     "card3": {
