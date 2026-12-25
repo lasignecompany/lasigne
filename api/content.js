@@ -22,6 +22,7 @@ export default async function handler(req,res){
   res.setHeader('Cache-Control','no-store');
   try{
     if(req.method==='GET'){
+      if(!isAuthenticated(req)) return res.status(401).json({error:'Não autorizado.'});
       const data=await readContent();
       return res.status(200).json(data);
     }
