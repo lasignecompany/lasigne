@@ -1109,7 +1109,7 @@
     "group": "Configurações",
     "type": "text",
     "maxLength": 20,
-    "default": "5519982933000"
+    "default": ""
   },
   {
     "key": "settings.directMessage",
